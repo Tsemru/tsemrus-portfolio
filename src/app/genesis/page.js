@@ -106,7 +106,7 @@ export default function Genesis() {
         
         <Button
           variant="contained"
-          onClick={() => router.push("/Oly")}
+          onClick={() => router.push("/PhotoManipulation")}
           sx={{ width: { xs: "100%", sm: "200px" }, py: 1.5, fontFamily: "Sora, sans-serif", fontWeight: 600, borderRadius: 2 }}
         >
           Next

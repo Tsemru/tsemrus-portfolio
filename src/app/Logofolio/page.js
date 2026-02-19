@@ -1,11 +1,13 @@
 "use client";
 
 import Footer from "@/components/Footer";
-import { Box, Typography, Card, CardMedia } from "@mui/material";
+import { Box, Typography, Card, Button, CardMedia } from "@mui/material";
 import { useTheme } from "@mui/material/styles";
+import { useRouter } from "next/navigation";
 
 export default function Logofolio() {
   const theme = useTheme();
+  const router = useRouter();
 
   const logos = [
 
@@ -124,41 +126,16 @@ export default function Logofolio() {
       </Box>
 
       {/* Buttons Section */}
-      <Box
-        sx={{
-          mt: 10,
-          display: "flex",
-          flexDirection: { xs: "column", sm: "row" },
-          justifyContent: "center",
-          gap: 3,
-          alignItems: "center",
-          overflow: "hidden",
-        }}
-      >
+      <Box sx={{ mt: 10, display: "flex", flexDirection: { xs: "column", sm: "row" }, justifyContent: "center", gap: 3, alignItems: "center" }}>
         
-
-        {/* Next Button */}
-        <Box
-          component="button"
-          onClick={() => router.push("/PhotoManipulation")}
-          sx={{
-            width: { xs: "100%", sm: "200px" },
-            py: 1.5,
-            bgcolor: theme.palette.primary.main,
-            color: theme.palette.primary.contrastText,
-            fontFamily: "Sora, sans-serif",
-            fontWeight: 600,
-            border: "none",
-            borderRadius: 2,
-            cursor: "pointer",
-            transition: "0.3s",
-            "&:hover": { bgcolor: theme.palette.primary.dark || theme.palette.primary.main },
-          }}
+        <Button
+          variant="contained"
+          onClick={() => router.push("/Oly")}
+          sx={{ width: { xs: "100%", sm: "200px" }, py: 1.5, fontFamily: "Sora, sans-serif", fontWeight: 600, borderRadius: 2 }}
         >
           Next
-        </Box>
+        </Button>
       </Box>
-
       
     </Box>
     <Footer />
