@@ -179,7 +179,7 @@ export default function AddisFly() {
       >
         <Button
           variant="outlined"
-          onClick={() => window.open("https://www.behance.net/", "_blank")}
+          onClick={() => window.open("https://www.behance.net/gallery/236355619/Addis-Fly-Social-Media-posts", "_blank")}
           sx={{
             width: { xs: "100%", sm: "200px" },
             py: 1.5,

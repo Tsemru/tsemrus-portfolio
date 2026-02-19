@@ -13,18 +13,17 @@ export default function ContactPage() {
   const theme = useTheme();
 
   const contactItems = [
-    { title: "Phone", icon: <PhoneIcon />, value: "+251 9XX XXX XXX" },
-    { title: "Email", icon: <EmailIcon />, value: "youremail@email.com" },
+    { title: "Phone", icon: <PhoneIcon />, value: "+251 961051283" },
+    { title: "Email", icon: <EmailIcon />, value: "tsemrufm8@gmail.com" },
     { title: "Name", icon: <PersonIcon />, value: "Tsemru Fikremariam" },
-    { title: "WhatsApp", icon: <WhatsAppIcon />, value: "+251 9XX XXX XXX" },
-    { title: "Telegram", icon: <TelegramIcon />, value: "@yourusername" },
+    { title: "WhatsApp", icon: <WhatsAppIcon />, value: "+251 961051283" },
+    { title: "Telegram", icon: <TelegramIcon />, value: "@tsemru" },
   ];
 
   const socialLinks = [
-    { icon: <InstagramIcon />, href: "https://instagram.com/", color: "#E1306C" },
-    { icon: <LinkedInIcon />, href: "https://linkedin.com/", color: "#0077B5" },
-    { icon: <TelegramIcon />, href: "https://t.me/", color: "#0088cc" },
-    { icon: <WhatsAppIcon />, href: "https://wa.me/", color: "#25D366" },
+    { icon: <InstagramIcon />, href: "https://www.instagram.com/tsemru_/", color: "#E1306C" },
+    { icon: <LinkedInIcon />, href: "https://www.linkedin.com/in/tsemru-fikremariam-34598624a/", color: "#0077B5" },
+    { icon: <TelegramIcon />, href: "https://t.me/tsemru/", color: "#0088cc" },
   ];
 
   return (

@@ -167,7 +167,7 @@ export default function PhotoManipulation() {
         {/* More on Behance */}
         <Box
           component="button"
-          onClick={() => window.open("https://www.behance.net/", "_blank")}
+          onClick={() => window.open("https://www.behance.net/gallery/236451595/Concept-Art-Collection-(Pre-AI-Works)", "_blank")}
           sx={{
             width: { xs: "100%", sm: "200px" },
             py: 1.5,
@@ -189,25 +189,7 @@ export default function PhotoManipulation() {
         </Box>
 
         {/* Next Button */}
-        <Box
-          component="button"
-          onClick={() => alert("Go to next project")}
-          sx={{
-            width: { xs: "100%", sm: "200px" },
-            py: 1.5,
-            bgcolor: theme.palette.primary.main,
-            color: theme.palette.primary.contrastText,
-            fontFamily: "Sora, sans-serif",
-            fontWeight: 600,
-            border: "none",
-            borderRadius: 2,
-            cursor: "pointer",
-            transition: "0.3s",
-            "&:hover": { bgcolor: theme.palette.primary.dark || theme.palette.primary.main },
-          }}
-        >
-          Next
-        </Box>
+    
       </Box>
 
       

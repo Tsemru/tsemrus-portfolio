@@ -103,19 +103,13 @@ export default function Genesis() {
 
       {/* Buttons Section */}
       <Box sx={{ mt: 10, display: "flex", flexDirection: { xs: "column", sm: "row" }, justifyContent: "center", gap: 3, alignItems: "center" }}>
-        <Button
-          variant="outlined"
-          onClick={() => window.open("https://www.behance.net/", "_blank")}
-          sx={{ width: { xs: "100%", sm: "200px" }, py: 1.5, fontFamily: "Sora, sans-serif", fontWeight: 600, borderRadius: 2 }}
-        >
-          More on Behance
-        </Button>
+        
         <Button
           variant="contained"
-          onClick={() => window.open("https://www.instagram.com/", "_blank")}
+          onClick={() => router.push("/Oly")}
           sx={{ width: { xs: "100%", sm: "200px" }, py: 1.5, fontFamily: "Sora, sans-serif", fontWeight: 600, borderRadius: 2 }}
         >
-          See on Instagram
+          Next
         </Button>
       </Box>
 

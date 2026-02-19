@@ -105,17 +105,17 @@ export default function Oly() {
       <Box sx={{ mt: 10, display: "flex", flexDirection: { xs: "column", sm: "row" }, justifyContent: "center", gap: 3, alignItems: "center" }}>
         <Button
           variant="outlined"
-          onClick={() => window.open("https://www.behance.net/", "_blank")}
+          onClick={() => window.open("https://www.behance.net/gallery/236354661/social-media-post-Design-for-oly", "_blank")}
           sx={{ width: { xs: "100%", sm: "200px" }, py: 1.5, fontFamily: "Sora, sans-serif", fontWeight: 600, borderRadius: 2 }}
         >
           More on Behance
         </Button>
         <Button
           variant="contained"
-          onClick={() => window.open("https://www.instagram.com/", "_blank")}
+          onClick={() => router.push("/viva")}
           sx={{ width: { xs: "100%", sm: "200px" }, py: 1.5, fontFamily: "Sora, sans-serif", fontWeight: 600, borderRadius: 2 }}
         >
-          See on Instagram
+          Next
         </Button>
       </Box>
 

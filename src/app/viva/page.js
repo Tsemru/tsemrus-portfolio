@@ -180,7 +180,7 @@ export default function Viva() {
       >
         <Button
           variant="outlined"
-          onClick={() => window.open("https://www.behance.net/", "_blank")}
+          onClick={() => window.open("https://www.behance.net/gallery/235722097/Viva-Game-Social-media-post-design", "_blank")}
           sx={{
             width: { xs: "100%", sm: "200px" },
             py: 1.5,
@@ -199,7 +199,7 @@ export default function Viva() {
         </Button>
         <Button
           variant="contained"
-          onClick={() => router.push("/Logofolio")}
+          onClick={() => router.push("/addisfly")}
           sx={{
             width: { xs: "100%", sm: "200px" },
             py: 1.5,
